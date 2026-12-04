@@ -1,0 +1,59 @@
+{
+  "created_utc": "2026-09-08T23:53:40.737645+00:00",
+  "inputs": {
+    "analysis_items": {
+      "file": "data/processed/analysis_items.csv",
+      "rows": 880
+    },
+    "controls": {
+      "file": "data/controls/qwen_instruct_direct_controls.json",
+      "rows": 12
+    }
+  },
+  "model": {
+    "identifier": "Qwen/Qwen3.5-9B",
+    "interface": "official chat template; matched context/word inputs; one user message; teacher-forced A/B; enable_thinking=False",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "outputs": {
+    "control_order": {
+      "file": "direct_controls_order.csv",
+      "rows": 48
+    },
+    "control_results": {
+      "file": "direct_controls.csv",
+      "rows": 24
+    },
+    "order": {
+      "file": "direct_judgement_order.csv",
+      "rows": 3520
+    },
+    "summary": {
+      "file": "direct_judgement_summary.json",
+      "rows": 1
+    },
+    "target": {
+      "file": "direct_judgement_target.csv",
+      "rows": 595
+    },
+    "triple": {
+      "file": "direct_judgement_triple.csv",
+      "rows": 880
+    }
+  },
+  "run_id": "munch-qwen3p5-9b-direct-20260908T234925Z",
+  "runtime": {
+    "attention_implementation": "eager",
+    "cuda_driver": "570.211.01",
+    "cuda_runtime": "12.8",
+    "dtype": "bfloat16",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "model_id": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "python": "3.12.3",
+    "pytorch": "2.8.0+cu128",
+    "transformers": "5.16.1"
+  },
+  "schema": "munch-qwen3.5-9b-matched-direct-manifest/v2",
+  "status": "complete"
+}

@@ -1,0 +1,423 @@
+{
+  "count": 4731,
+  "hidden_size": 4096,
+  "statistics_sha256": "1055ef2e972fc393bcd801170eea6ac87746799b259bcd1c7a5a2677e8e54b8c",
+  "status": "pass",
+  "std_min": 0.4573981662307917
+}
+stage_elapsed_seconds[reference_validation]=0.470229462
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:   0%|          | 1/427 [00:00<01:01,  6.95it/s]Loading weights:   9%|▉         | 38/427 [00:00<00:02, 186.86it/s]Loading weights:  15%|█▌        | 66/427 [00:00<00:01, 223.86it/s]Loading weights:  22%|██▏       | 96/427 [00:00<00:01, 245.99it/s]Loading weights:  31%|███       | 131/427 [00:00<00:01, 263.05it/s]Loading weights:  39%|███▉      | 168/427 [00:00<00:00, 292.50it/s]Loading weights:  47%|████▋     | 200/427 [00:00<00:00, 292.59it/s]Loading weights:  54%|█████▍    | 230/427 [00:00<00:00, 288.60it/s]Loading weights:  61%|██████    | 260/427 [00:01<00:00, 274.68it/s]Loading weights:  69%|██████▊   | 293/427 [00:01<00:00, 289.53it/s]Loading weights:  77%|███████▋  | 328/427 [00:01<00:00, 304.70it/s]Loading weights:  84%|████████▍ | 359/427 [00:01<00:00, 303.21it/s]Loading weights:  91%|█████████▏| 390/427 [00:01<00:00, 297.39it/s]Loading weights:  98%|█████████▊| 420/427 [00:01<00:00, 283.63it/s]Loading weights: 100%|██████████| 427/427 [00:01<00:00, 272.74it/s]
+[transformers] Passing `generation_config` together with generation-related arguments=({'num_return_sequences'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+production_progress=25/7920 generated_this_invocation=25
+production_progress=50/7920 generated_this_invocation=50
+production_progress=75/7920 generated_this_invocation=75
+production_progress=100/7920 generated_this_invocation=100
+production_progress=125/7920 generated_this_invocation=125
+production_progress=150/7920 generated_this_invocation=150
+production_progress=175/7920 generated_this_invocation=175
+production_progress=200/7920 generated_this_invocation=200
+production_progress=225/7920 generated_this_invocation=225
+production_progress=250/7920 generated_this_invocation=250
+production_progress=275/7920 generated_this_invocation=275
+production_progress=300/7920 generated_this_invocation=300
+production_progress=325/7920 generated_this_invocation=325
+production_progress=350/7920 generated_this_invocation=350
+production_progress=375/7920 generated_this_invocation=375
+production_progress=400/7920 generated_this_invocation=400
+production_progress=425/7920 generated_this_invocation=425
+production_progress=450/7920 generated_this_invocation=450
+production_progress=475/7920 generated_this_invocation=475
+production_progress=500/7920 generated_this_invocation=500
+production_progress=525/7920 generated_this_invocation=525
+production_progress=550/7920 generated_this_invocation=550
+production_progress=575/7920 generated_this_invocation=575
+production_progress=600/7920 generated_this_invocation=600
+production_progress=625/7920 generated_this_invocation=625
+production_progress=650/7920 generated_this_invocation=650
+production_progress=675/7920 generated_this_invocation=675
+production_progress=700/7920 generated_this_invocation=700
+production_progress=725/7920 generated_this_invocation=725
+production_progress=750/7920 generated_this_invocation=750
+production_progress=775/7920 generated_this_invocation=775
+production_progress=800/7920 generated_this_invocation=800
+production_progress=825/7920 generated_this_invocation=825
+production_progress=850/7920 generated_this_invocation=850
+production_progress=875/7920 generated_this_invocation=875
+production_progress=900/7920 generated_this_invocation=900
+production_progress=925/7920 generated_this_invocation=925
+production_progress=950/7920 generated_this_invocation=950
+production_progress=975/7920 generated_this_invocation=975
+production_progress=1000/7920 generated_this_invocation=1000
+production_progress=1025/7920 generated_this_invocation=1025
+production_progress=1050/7920 generated_this_invocation=1050
+production_progress=1075/7920 generated_this_invocation=1075
+production_progress=1100/7920 generated_this_invocation=1100
+production_progress=1125/7920 generated_this_invocation=1125
+production_progress=1150/7920 generated_this_invocation=1150
+production_progress=1175/7920 generated_this_invocation=1175
+production_progress=1200/7920 generated_this_invocation=1200
+production_progress=1225/7920 generated_this_invocation=1225
+production_progress=1250/7920 generated_this_invocation=1250
+production_progress=1275/7920 generated_this_invocation=1275
+production_progress=1300/7920 generated_this_invocation=1300
+production_progress=1325/7920 generated_this_invocation=1325
+production_progress=1350/7920 generated_this_invocation=1350
+production_progress=1375/7920 generated_this_invocation=1375
+production_progress=1400/7920 generated_this_invocation=1400
+production_progress=1425/7920 generated_this_invocation=1425
+production_progress=1450/7920 generated_this_invocation=1450
+production_progress=1475/7920 generated_this_invocation=1475
+production_progress=1500/7920 generated_this_invocation=1500
+production_progress=1525/7920 generated_this_invocation=1525
+production_progress=1550/7920 generated_this_invocation=1550
+production_progress=1575/7920 generated_this_invocation=1575
+production_progress=1600/7920 generated_this_invocation=1600
+production_progress=1625/7920 generated_this_invocation=1625
+production_progress=1650/7920 generated_this_invocation=1650
+production_progress=1675/7920 generated_this_invocation=1675
+production_progress=1700/7920 generated_this_invocation=1700
+production_progress=1725/7920 generated_this_invocation=1725
+production_progress=1750/7920 generated_this_invocation=1750
+production_progress=1775/7920 generated_this_invocation=1775
+production_progress=1800/7920 generated_this_invocation=1800
+production_progress=1825/7920 generated_this_invocation=1825
+production_progress=1850/7920 generated_this_invocation=1850
+production_progress=1875/7920 generated_this_invocation=1875
+production_progress=1900/7920 generated_this_invocation=1900
+production_progress=1925/7920 generated_this_invocation=1925
+production_progress=1950/7920 generated_this_invocation=1950
+production_progress=1975/7920 generated_this_invocation=1975
+production_progress=2000/7920 generated_this_invocation=2000
+production_progress=2025/7920 generated_this_invocation=2025
+production_progress=2050/7920 generated_this_invocation=2050
+production_progress=2075/7920 generated_this_invocation=2075
+production_progress=2100/7920 generated_this_invocation=2100
+production_progress=2125/7920 generated_this_invocation=2125
+production_progress=2150/7920 generated_this_invocation=2150
+production_progress=2175/7920 generated_this_invocation=2175
+production_progress=2200/7920 generated_this_invocation=2200
+production_progress=2225/7920 generated_this_invocation=2225
+production_progress=2250/7920 generated_this_invocation=2250
+production_progress=2275/7920 generated_this_invocation=2275
+production_progress=2300/7920 generated_this_invocation=2300
+production_progress=2325/7920 generated_this_invocation=2325
+production_progress=2350/7920 generated_this_invocation=2350
+production_progress=2375/7920 generated_this_invocation=2375
+production_progress=2400/7920 generated_this_invocation=2400
+production_progress=2425/7920 generated_this_invocation=2425
+production_progress=2450/7920 generated_this_invocation=2450
+production_progress=2475/7920 generated_this_invocation=2475
+production_progress=2500/7920 generated_this_invocation=2500
+production_progress=2525/7920 generated_this_invocation=2525
+production_progress=2550/7920 generated_this_invocation=2550
+production_progress=2575/7920 generated_this_invocation=2575
+production_progress=2600/7920 generated_this_invocation=2600
+production_progress=2625/7920 generated_this_invocation=2625
+production_progress=2650/7920 generated_this_invocation=2650
+production_progress=2675/7920 generated_this_invocation=2675
+production_progress=2700/7920 generated_this_invocation=2700
+production_progress=2725/7920 generated_this_invocation=2725
+production_progress=2750/7920 generated_this_invocation=2750
+production_progress=2775/7920 generated_this_invocation=2775
+production_progress=2800/7920 generated_this_invocation=2800
+production_progress=2825/7920 generated_this_invocation=2825
+production_progress=2850/7920 generated_this_invocation=2850
+production_progress=2875/7920 generated_this_invocation=2875
+production_progress=2900/7920 generated_this_invocation=2900
+production_progress=2925/7920 generated_this_invocation=2925
+production_progress=2950/7920 generated_this_invocation=2950
+production_progress=2975/7920 generated_this_invocation=2975
+production_progress=3000/7920 generated_this_invocation=3000
+production_progress=3025/7920 generated_this_invocation=3025
+production_progress=3050/7920 generated_this_invocation=3050
+production_progress=3075/7920 generated_this_invocation=3075
+production_progress=3100/7920 generated_this_invocation=3100
+production_progress=3125/7920 generated_this_invocation=3125
+production_progress=3150/7920 generated_this_invocation=3150
+production_progress=3175/7920 generated_this_invocation=3175
+production_progress=3200/7920 generated_this_invocation=3200
+production_progress=3225/7920 generated_this_invocation=3225
+production_progress=3250/7920 generated_this_invocation=3250
+production_progress=3275/7920 generated_this_invocation=3275
+production_progress=3300/7920 generated_this_invocation=3300
+production_progress=3325/7920 generated_this_invocation=3325
+production_progress=3350/7920 generated_this_invocation=3350
+production_progress=3375/7920 generated_this_invocation=3375
+production_progress=3400/7920 generated_this_invocation=3400
+production_progress=3425/7920 generated_this_invocation=3425
+production_progress=3450/7920 generated_this_invocation=3450
+production_progress=3475/7920 generated_this_invocation=3475
+production_progress=3500/7920 generated_this_invocation=3500
+production_progress=3525/7920 generated_this_invocation=3525
+production_progress=3550/7920 generated_this_invocation=3550
+production_progress=3575/7920 generated_this_invocation=3575
+production_progress=3600/7920 generated_this_invocation=3600
+production_progress=3625/7920 generated_this_invocation=3625
+production_progress=3650/7920 generated_this_invocation=3650
+production_progress=3675/7920 generated_this_invocation=3675
+production_progress=3700/7920 generated_this_invocation=3700
+production_progress=3725/7920 generated_this_invocation=3725
+production_progress=3750/7920 generated_this_invocation=3750
+production_progress=3775/7920 generated_this_invocation=3775
+production_progress=3800/7920 generated_this_invocation=3800
+production_progress=3825/7920 generated_this_invocation=3825
+production_progress=3850/7920 generated_this_invocation=3850
+production_progress=3875/7920 generated_this_invocation=3875
+production_progress=3900/7920 generated_this_invocation=3900
+production_progress=3925/7920 generated_this_invocation=3925
+production_progress=3950/7920 generated_this_invocation=3950
+production_progress=3975/7920 generated_this_invocation=3975
+production_progress=4000/7920 generated_this_invocation=4000
+production_progress=4025/7920 generated_this_invocation=4025
+production_progress=4050/7920 generated_this_invocation=4050
+production_progress=4075/7920 generated_this_invocation=4075
+production_progress=4100/7920 generated_this_invocation=4100
+production_progress=4125/7920 generated_this_invocation=4125
+production_progress=4150/7920 generated_this_invocation=4150
+production_progress=4175/7920 generated_this_invocation=4175
+production_progress=4200/7920 generated_this_invocation=4200
+production_progress=4225/7920 generated_this_invocation=4225
+production_progress=4250/7920 generated_this_invocation=4250
+production_progress=4275/7920 generated_this_invocation=4275
+production_progress=4300/7920 generated_this_invocation=4300
+production_progress=4325/7920 generated_this_invocation=4325
+production_progress=4350/7920 generated_this_invocation=4350
+production_progress=4375/7920 generated_this_invocation=4375
+production_progress=4400/7920 generated_this_invocation=4400
+production_progress=4425/7920 generated_this_invocation=4425
+production_progress=4450/7920 generated_this_invocation=4450
+production_progress=4475/7920 generated_this_invocation=4475
+production_progress=4500/7920 generated_this_invocation=4500
+production_progress=4525/7920 generated_this_invocation=4525
+production_progress=4550/7920 generated_this_invocation=4550
+production_progress=4575/7920 generated_this_invocation=4575
+production_progress=4600/7920 generated_this_invocation=4600
+production_progress=4625/7920 generated_this_invocation=4625
+production_progress=4650/7920 generated_this_invocation=4650
+production_progress=4675/7920 generated_this_invocation=4675
+production_progress=4700/7920 generated_this_invocation=4700
+production_progress=4725/7920 generated_this_invocation=4725
+production_progress=4750/7920 generated_this_invocation=4750
+production_progress=4775/7920 generated_this_invocation=4775
+production_progress=4800/7920 generated_this_invocation=4800
+production_progress=4825/7920 generated_this_invocation=4825
+production_progress=4850/7920 generated_this_invocation=4850
+production_progress=4875/7920 generated_this_invocation=4875
+production_progress=4900/7920 generated_this_invocation=4900
+production_progress=4925/7920 generated_this_invocation=4925
+production_progress=4950/7920 generated_this_invocation=4950
+production_progress=4975/7920 generated_this_invocation=4975
+production_progress=5000/7920 generated_this_invocation=5000
+production_progress=5025/7920 generated_this_invocation=5025
+production_progress=5050/7920 generated_this_invocation=5050
+production_progress=5075/7920 generated_this_invocation=5075
+production_progress=5100/7920 generated_this_invocation=5100
+production_progress=5125/7920 generated_this_invocation=5125
+production_progress=5150/7920 generated_this_invocation=5150
+production_progress=5175/7920 generated_this_invocation=5175
+production_progress=5200/7920 generated_this_invocation=5200
+production_progress=5225/7920 generated_this_invocation=5225
+production_progress=5250/7920 generated_this_invocation=5250
+production_progress=5275/7920 generated_this_invocation=5275
+production_progress=5300/7920 generated_this_invocation=5300
+production_progress=5325/7920 generated_this_invocation=5325
+production_progress=5350/7920 generated_this_invocation=5350
+production_progress=5375/7920 generated_this_invocation=5375
+production_progress=5400/7920 generated_this_invocation=5400
+production_progress=5425/7920 generated_this_invocation=5425
+production_progress=5450/7920 generated_this_invocation=5450
+production_progress=5475/7920 generated_this_invocation=5475
+production_progress=5500/7920 generated_this_invocation=5500
+production_progress=5525/7920 generated_this_invocation=5525
+production_progress=5550/7920 generated_this_invocation=5550
+production_progress=5575/7920 generated_this_invocation=5575
+production_progress=5600/7920 generated_this_invocation=5600
+production_progress=5625/7920 generated_this_invocation=5625
+production_progress=5650/7920 generated_this_invocation=5650
+production_progress=5675/7920 generated_this_invocation=5675
+production_progress=5700/7920 generated_this_invocation=5700
+production_progress=5725/7920 generated_this_invocation=5725
+production_progress=5750/7920 generated_this_invocation=5750
+production_progress=5775/7920 generated_this_invocation=5775
+production_progress=5800/7920 generated_this_invocation=5800
+production_progress=5825/7920 generated_this_invocation=5825
+production_progress=5850/7920 generated_this_invocation=5850
+production_progress=5875/7920 generated_this_invocation=5875
+production_progress=5900/7920 generated_this_invocation=5900
+production_progress=5925/7920 generated_this_invocation=5925
+production_progress=5950/7920 generated_this_invocation=5950
+production_progress=5975/7920 generated_this_invocation=5975
+production_progress=6000/7920 generated_this_invocation=6000
+production_progress=6025/7920 generated_this_invocation=6025
+production_progress=6050/7920 generated_this_invocation=6050
+production_progress=6075/7920 generated_this_invocation=6075
+production_progress=6100/7920 generated_this_invocation=6100
+production_progress=6125/7920 generated_this_invocation=6125
+production_progress=6150/7920 generated_this_invocation=6150
+production_progress=6175/7920 generated_this_invocation=6175
+production_progress=6200/7920 generated_this_invocation=6200
+production_progress=6225/7920 generated_this_invocation=6225
+production_progress=6250/7920 generated_this_invocation=6250
+production_progress=6275/7920 generated_this_invocation=6275
+production_progress=6300/7920 generated_this_invocation=6300
+production_progress=6325/7920 generated_this_invocation=6325
+production_progress=6350/7920 generated_this_invocation=6350
+production_progress=6375/7920 generated_this_invocation=6375
+production_progress=6400/7920 generated_this_invocation=6400
+production_progress=6425/7920 generated_this_invocation=6425
+production_progress=6450/7920 generated_this_invocation=6450
+production_progress=6475/7920 generated_this_invocation=6475
+production_progress=6500/7920 generated_this_invocation=6500
+production_progress=6525/7920 generated_this_invocation=6525
+production_progress=6550/7920 generated_this_invocation=6550
+production_progress=6575/7920 generated_this_invocation=6575
+production_progress=6600/7920 generated_this_invocation=6600
+production_progress=6625/7920 generated_this_invocation=6625
+production_progress=6650/7920 generated_this_invocation=6650
+production_progress=6675/7920 generated_this_invocation=6675
+production_progress=6700/7920 generated_this_invocation=6700
+production_progress=6725/7920 generated_this_invocation=6725
+production_progress=6750/7920 generated_this_invocation=6750
+production_progress=6775/7920 generated_this_invocation=6775
+production_progress=6800/7920 generated_this_invocation=6800
+production_progress=6825/7920 generated_this_invocation=6825
+production_progress=6850/7920 generated_this_invocation=6850
+production_progress=6875/7920 generated_this_invocation=6875
+production_progress=6900/7920 generated_this_invocation=6900
+production_progress=6925/7920 generated_this_invocation=6925
+production_progress=6950/7920 generated_this_invocation=6950
+production_progress=6975/7920 generated_this_invocation=6975
+production_progress=7000/7920 generated_this_invocation=7000
+production_progress=7025/7920 generated_this_invocation=7025
+production_progress=7050/7920 generated_this_invocation=7050
+production_progress=7075/7920 generated_this_invocation=7075
+production_progress=7100/7920 generated_this_invocation=7100
+production_progress=7125/7920 generated_this_invocation=7125
+production_progress=7150/7920 generated_this_invocation=7150
+production_progress=7175/7920 generated_this_invocation=7175
+production_progress=7200/7920 generated_this_invocation=7200
+production_progress=7225/7920 generated_this_invocation=7225
+production_progress=7250/7920 generated_this_invocation=7250
+production_progress=7275/7920 generated_this_invocation=7275
+production_progress=7300/7920 generated_this_invocation=7300
+production_progress=7325/7920 generated_this_invocation=7325
+production_progress=7350/7920 generated_this_invocation=7350
+production_progress=7375/7920 generated_this_invocation=7375
+production_progress=7400/7920 generated_this_invocation=7400
+production_progress=7425/7920 generated_this_invocation=7425
+production_progress=7450/7920 generated_this_invocation=7450
+production_progress=7475/7920 generated_this_invocation=7475
+production_progress=7500/7920 generated_this_invocation=7500
+production_progress=7525/7920 generated_this_invocation=7525
+production_progress=7550/7920 generated_this_invocation=7550
+production_progress=7575/7920 generated_this_invocation=7575
+production_progress=7600/7920 generated_this_invocation=7600
+production_progress=7625/7920 generated_this_invocation=7625
+production_progress=7650/7920 generated_this_invocation=7650
+production_progress=7675/7920 generated_this_invocation=7675
+production_progress=7700/7920 generated_this_invocation=7700
+production_progress=7725/7920 generated_this_invocation=7725
+production_progress=7750/7920 generated_this_invocation=7750
+production_progress=7775/7920 generated_this_invocation=7775
+production_progress=7800/7920 generated_this_invocation=7800
+production_progress=7825/7920 generated_this_invocation=7825
+production_progress=7850/7920 generated_this_invocation=7850
+production_progress=7875/7920 generated_this_invocation=7875
+production_progress=7900/7920 generated_this_invocation=7900
+production_progress=7920/7920 generated_this_invocation=7920
+Qwen3.5-9B production continuation run finished
+run_id=munch-qwen3p5-9b-20260908T224851Z-9fd86dafddf5
+status=complete
+observed_items=880
+expected_items=880
+observed_groups=7920
+expected_groups=7920
+observed_continuations=253440
+expected_continuations=253440
+duplicate_groups=0
+missing_groups=0
+stage_elapsed_seconds[continuation_generation]=2707.294339754
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:   0%|          | 1/427 [00:02<19:15,  2.71s/it]Loading weights:   0%|          | 2/427 [00:05<19:14,  2.72s/it]Loading weights:   2%|▏         | 9/427 [00:05<03:05,  2.25it/s]Loading weights:   2%|▏         | 10/427 [00:06<02:54,  2.39it/s]Loading weights:   3%|▎         | 11/427 [00:06<02:49,  2.45it/s]Loading weights:   3%|▎         | 14/427 [00:06<01:53,  3.65it/s]Loading weights:   4%|▎         | 15/427 [00:06<01:44,  3.95it/s]Loading weights:   5%|▌         | 23/427 [00:07<00:41,  9.75it/s]Loading weights:   6%|▌         | 25/427 [00:07<00:40, 10.02it/s]Loading weights:   6%|▋         | 27/427 [00:07<00:48,  8.17it/s]Loading weights:   7%|▋         | 29/427 [00:08<01:12,  5.52it/s]Loading weights:   9%|▊         | 37/427 [00:08<00:35, 10.84it/s]Loading weights:   9%|▉         | 39/427 [00:08<00:34, 11.11it/s]Loading weights:  10%|▉         | 41/427 [00:09<00:43,  8.93it/s]Loading weights:  10%|█         | 43/427 [00:09<00:58,  6.60it/s]Loading weights:  11%|█         | 46/427 [00:10<00:51,  7.43it/s]Loading weights:  11%|█         | 48/427 [00:10<01:01,  6.16it/s]Loading weights:  12%|█▏        | 52/427 [00:10<00:47,  7.98it/s]Loading weights:  13%|█▎        | 54/427 [00:11<00:46,  7.95it/s]Loading weights:  14%|█▍        | 60/427 [00:11<00:35, 10.38it/s]Loading weights:  15%|█▌        | 66/427 [00:12<00:34, 10.46it/s]Loading weights:  16%|█▌        | 68/427 [00:12<00:44,  8.07it/s]Loading weights:  18%|█▊        | 77/427 [00:12<00:26, 13.43it/s]Loading weights:  19%|█▊        | 80/427 [00:13<00:36,  9.49it/s]Loading weights:  19%|█▉        | 82/427 [00:13<00:37,  9.09it/s]Loading weights:  21%|██        | 90/427 [00:14<00:28, 11.72it/s]Loading weights:  22%|██▏       | 94/427 [00:15<00:38,  8.63it/s]Loading weights:  23%|██▎       | 99/427 [00:15<00:30, 10.75it/s]Loading weights:  24%|██▎       | 101/427 [00:16<00:50,  6.46it/s]Loading weights:  24%|██▍       | 104/427 [00:16<00:41,  7.75it/s]Loading weights:  25%|██▍       | 106/427 [00:16<00:41,  7.65it/s]Loading weights:  27%|██▋       | 114/427 [00:17<00:26, 11.79it/s]Loading weights:  28%|██▊       | 119/427 [00:17<00:30, 10.05it/s]Loading weights:  28%|██▊       | 121/427 [00:18<00:39,  7.75it/s]Loading weights:  30%|███       | 130/427 [00:18<00:24, 12.35it/s]Loading weights:  31%|███       | 133/427 [00:19<00:29,  9.93it/s]Loading weights:  32%|███▏      | 135/427 [00:19<00:32,  9.05it/s]Loading weights:  33%|███▎      | 143/427 [00:19<00:19, 14.92it/s]Loading weights:  34%|███▍      | 146/427 [00:20<00:29,  9.49it/s]Loading weights:  35%|███▍      | 148/427 [00:20<00:36,  7.63it/s]Loading weights:  35%|███▌      | 151/427 [00:21<00:32,  8.39it/s]Loading weights:  36%|███▌      | 153/427 [00:21<00:30,  9.07it/s]Loading weights:  36%|███▋      | 155/427 [00:21<00:29,  9.18it/s]Loading weights:  37%|███▋      | 158/427 [00:21<00:28,  9.49it/s]Loading weights:  37%|███▋      | 160/427 [00:22<00:27,  9.82it/s]Loading weights:  39%|███▉      | 168/427 [00:22<00:16, 15.53it/s]Loading weights:  40%|███▉      | 170/427 [00:22<00:16, 15.87it/s]Loading weights:  40%|████      | 172/427 [00:22<00:16, 15.35it/s]Loading weights:  41%|████      | 174/427 [00:22<00:21, 11.54it/s]Loading weights:  42%|████▏     | 180/427 [00:23<00:18, 13.46it/s]Loading weights:  43%|████▎     | 185/427 [00:23<00:15, 15.44it/s]Loading weights:  44%|████▍     | 187/427 [00:24<00:23, 10.24it/s]Loading weights:  44%|████▍     | 189/427 [00:24<00:24,  9.68it/s]Loading weights:  46%|████▌     | 196/427 [00:24<00:14, 16.25it/s]Loading weights:  47%|████▋     | 199/427 [00:25<00:21, 10.77it/s]Loading weights:  48%|████▊     | 205/427 [00:25<00:14, 15.18it/s]Loading weights:  49%|████▊     | 208/427 [00:25<00:16, 13.26it/s]Loading weights:  49%|████▉     | 211/427 [00:25<00:19, 11.29it/s]Loading weights:  51%|█████▏    | 219/427 [00:26<00:12, 17.13it/s]Loading weights:  52%|█████▏    | 222/427 [00:26<00:13, 15.44it/s]Loading weights:  52%|█████▏    | 224/427 [00:26<00:15, 12.86it/s]Loading weights:  53%|█████▎    | 226/427 [00:28<00:39,  5.07it/s]Loading weights:  55%|█████▌    | 236/427 [00:28<00:21,  8.79it/s]Loading weights:  56%|█████▌    | 239/427 [00:29<00:28,  6.65it/s]Loading weights:  56%|█████▋    | 241/427 [00:30<00:36,  5.06it/s]Loading weights:  58%|█████▊    | 249/427 [00:30<00:21,  8.45it/s]Loading weights:  59%|█████▉    | 253/427 [00:31<00:20,  8.51it/s]Loading weights:  60%|█████▉    | 255/427 [00:31<00:21,  7.93it/s]Loading weights:  60%|██████    | 258/427 [00:31<00:18,  9.35it/s]Loading weights:  61%|██████    | 260/427 [00:31<00:20,  8.09it/s]Loading weights:  62%|██████▏   | 264/427 [00:32<00:15, 10.54it/s]Loading weights:  64%|██████▍   | 273/427 [00:32<00:08, 17.48it/s]Loading weights:  65%|██████▍   | 276/427 [00:32<00:09, 16.05it/s]Loading weights:  65%|██████▌   | 278/427 [00:32<00:10, 13.79it/s]Loading weights:  66%|██████▌   | 280/427 [00:33<00:12, 11.34it/s]Loading weights:  67%|██████▋   | 288/427 [00:34<00:13, 10.34it/s]Loading weights:  68%|██████▊   | 290/427 [00:34<00:14,  9.50it/s]Loading weights:  68%|██████▊   | 292/427 [00:34<00:17,  7.81it/s]Loading weights:  69%|██████▊   | 293/427 [00:34<00:17,  7.52it/s]Loading weights:  69%|██████▉   | 294/427 [00:35<00:18,  7.28it/s]Loading weights:  71%|███████   | 302/427 [00:35<00:07, 16.32it/s]Loading weights:  71%|███████▏  | 305/427 [00:35<00:10, 11.40it/s]Loading weights:  72%|███████▏  | 308/427 [00:36<00:18,  6.51it/s]Loading weights:  73%|███████▎  | 311/427 [00:37<00:21,  5.35it/s]Loading weights:  73%|███████▎  | 313/427 [00:37<00:20,  5.58it/s]Loading weights:  74%|███████▍  | 317/427 [00:38<00:14,  7.62it/s]Loading weights:  76%|███████▋  | 326/427 [00:38<00:07, 14.00it/s]Loading weights:  78%|███████▊  | 331/427 [00:38<00:07, 12.68it/s]Loading weights:  78%|███████▊  | 333/427 [00:40<00:17,  5.40it/s]Loading weights:  80%|███████▉  | 340/427 [00:40<00:10,  8.03it/s]Loading weights:  80%|████████  | 342/427 [00:40<00:09,  8.77it/s]Loading weights:  81%|████████  | 345/427 [00:41<00:10,  7.77it/s]Loading weights:  81%|████████▏ | 347/427 [00:42<00:15,  5.06it/s]Loading weights:  83%|████████▎ | 355/427 [00:42<00:07,  9.05it/s]Loading weights:  84%|████████▎ | 357/427 [00:42<00:07,  9.52it/s]Loading weights:  84%|████████▍ | 359/427 [00:42<00:07,  8.95it/s]Loading weights:  85%|████████▍ | 361/427 [00:43<00:07,  8.64it/s]Loading weights:  85%|████████▌ | 364/427 [00:43<00:07,  8.61it/s]Loading weights:  86%|████████▌ | 366/427 [00:43<00:06,  8.94it/s]Loading weights:  86%|████████▌ | 368/427 [00:44<00:06,  8.49it/s]Loading weights:  87%|████████▋ | 371/427 [00:44<00:05, 11.13it/s]Loading weights:  89%|████████▉ | 380/427 [00:44<00:04, 11.51it/s]Loading weights:  89%|████████▉ | 382/427 [00:45<00:04,  9.96it/s]Loading weights:  90%|████████▉ | 384/427 [00:45<00:05,  7.53it/s]Loading weights:  90%|█████████ | 385/427 [00:45<00:05,  7.33it/s]Loading weights:  90%|█████████ | 386/427 [00:46<00:05,  7.24it/s]Loading weights:  92%|█████████▏| 394/427 [00:46<00:03, 10.81it/s]Loading weights:  93%|█████████▎| 396/427 [00:46<00:02, 11.57it/s]Loading weights:  93%|█████████▎| 398/427 [00:47<00:04,  6.33it/s]Loading weights:  94%|█████████▎| 400/427 [00:47<00:04,  6.57it/s]Loading weights:  96%|█████████▌| 408/427 [00:48<00:02,  8.71it/s]Loading weights:  96%|█████████▋| 412/427 [00:49<00:01,  8.36it/s]Loading weights:  97%|█████████▋| 413/427 [00:49<00:01,  7.97it/s]Loading weights:  97%|█████████▋| 414/427 [00:49<00:01,  7.95it/s]Loading weights:  98%|█████████▊| 417/427 [00:49<00:01,  9.22it/s]Loading weights:  98%|█████████▊| 418/427 [00:49<00:01,  8.41it/s]Loading weights:  98%|█████████▊| 419/427 [00:49<00:01,  7.79it/s]Loading weights:  99%|█████████▊| 421/427 [00:50<00:00,  9.33it/s]Loading weights: 100%|█████████▉| 425/427 [00:50<00:00, 11.70it/s]Loading weights: 100%|██████████| 427/427 [00:50<00:00,  8.48it/s]
+Distance and aggregation pipeline completed
+triple_seed_rows=2640
+triple_rows=880
+sentence_rows=595
+comparisons=M-A,M-I
+status=pass
+stage_elapsed_seconds[distance]=809.583528739
+estimate=0.014265092430439762
+cr1_standard_error=0.0012705559600225632
+one_sided_p_value=8.6639767052434186e-27
+status=pass
+stage_elapsed_seconds[primary_analysis]=2.251326375
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:   0%|          | 1/427 [00:04<34:38,  4.88s/it]Loading weights:   2%|▏         | 9/427 [00:05<03:01,  2.30it/s]Loading weights:   3%|▎         | 11/427 [00:05<02:25,  2.85it/s]Loading weights:   3%|▎         | 13/427 [00:05<02:10,  3.16it/s]Loading weights:   3%|▎         | 14/427 [00:06<02:07,  3.23it/s]Loading weights:   4%|▎         | 15/427 [00:06<02:02,  3.36it/s]Loading weights:   5%|▌         | 23/427 [00:06<00:43,  9.22it/s]Loading weights:   6%|▌         | 26/427 [00:06<00:39, 10.05it/s]Loading weights:   7%|▋         | 28/427 [00:07<01:16,  5.23it/s]Loading weights:   7%|▋         | 30/427 [00:08<01:15,  5.23it/s]Loading weights:   9%|▊         | 37/427 [00:08<00:52,  7.45it/s]Loading weights:   9%|▉         | 39/427 [00:09<00:52,  7.43it/s]Loading weights:  10%|▉         | 41/427 [00:09<01:10,  5.48it/s]Loading weights:  10%|▉         | 42/427 [00:10<01:16,  5.01it/s]Loading weights:  10%|█         | 43/427 [00:10<01:20,  4.75it/s]Loading weights:  11%|█         | 46/427 [00:10<01:02,  6.06it/s]Loading weights:  11%|█         | 47/427 [00:11<01:45,  3.60it/s]Loading weights:  12%|█▏        | 51/427 [00:11<01:08,  5.47it/s]Loading weights:  13%|█▎        | 54/427 [00:12<01:02,  6.00it/s]Loading weights:  15%|█▍        | 62/427 [00:12<00:36,  9.93it/s]Loading weights:  15%|█▍        | 64/427 [00:12<00:35, 10.09it/s]Loading weights:  15%|█▌        | 66/427 [00:14<01:35,  3.77it/s]Loading weights:  18%|█▊        | 76/427 [00:15<00:43,  8.12it/s]Loading weights:  19%|█▊        | 79/427 [00:15<00:43,  7.96it/s]Loading weights:  19%|█▉        | 81/427 [00:16<01:09,  5.01it/s]Loading weights:  19%|█▉        | 83/427 [00:16<01:06,  5.19it/s]Loading weights:  21%|██        | 90/427 [00:17<00:37,  9.11it/s]Loading weights:  22%|██▏       | 93/427 [00:17<00:42,  7.93it/s]Loading weights:  22%|██▏       | 95/427 [00:18<00:52,  6.34it/s]Loading weights:  23%|██▎       | 97/427 [00:18<00:58,  5.63it/s]Loading weights:  23%|██▎       | 99/427 [00:19<01:25,  3.82it/s]Loading weights:  24%|██▎       | 101/427 [00:20<01:21,  4.00it/s]Loading weights:  25%|██▍       | 105/427 [00:20<00:53,  6.03it/s]Loading weights:  25%|██▌       | 107/427 [00:20<00:46,  6.85it/s]Loading weights:  27%|██▋       | 115/427 [00:20<00:24, 12.69it/s]Loading weights:  27%|██▋       | 117/427 [00:21<00:35,  8.84it/s]Loading weights:  28%|██▊       | 119/427 [00:21<00:38,  8.02it/s]Loading weights:  28%|██▊       | 121/427 [00:22<00:46,  6.54it/s]Loading weights:  30%|██▉       | 128/427 [00:22<00:30,  9.80it/s]Loading weights:  31%|███       | 131/427 [00:22<00:25, 11.70it/s]Loading weights:  31%|███       | 133/427 [00:23<00:36,  8.08it/s]Loading weights:  32%|███▏      | 135/427 [00:23<00:46,  6.31it/s]Loading weights:  33%|███▎      | 143/427 [00:24<00:31,  9.09it/s]Loading weights:  34%|███▍      | 145/427 [00:25<00:51,  5.50it/s]Loading weights:  35%|███▍      | 148/427 [00:25<00:43,  6.44it/s]Loading weights:  35%|███▍      | 149/427 [00:26<00:54,  5.07it/s]Loading weights:  36%|███▌      | 152/427 [00:26<00:48,  5.73it/s]Loading weights:  36%|███▌      | 153/427 [00:27<01:15,  3.62it/s]Loading weights:  37%|███▋      | 156/427 [00:28<01:00,  4.45it/s]Loading weights:  37%|███▋      | 159/427 [00:28<00:45,  5.93it/s]Loading weights:  39%|███▉      | 166/427 [00:28<00:32,  8.11it/s]Loading weights:  40%|████      | 171/427 [00:29<00:24, 10.29it/s]Loading weights:  41%|████      | 173/427 [00:30<00:44,  5.74it/s]Loading weights:  42%|████▏     | 181/427 [00:30<00:24, 10.11it/s]Loading weights:  43%|████▎     | 184/427 [00:30<00:23, 10.27it/s]Loading weights:  44%|████▎     | 186/427 [00:31<00:33,  7.25it/s]Loading weights:  44%|████▍     | 188/427 [00:31<00:39,  6.01it/s]Loading weights:  45%|████▌     | 194/427 [00:32<00:25,  9.02it/s]Loading weights:  46%|████▋     | 198/427 [00:32<00:30,  7.47it/s]Loading weights:  48%|████▊     | 205/427 [00:33<00:20, 10.83it/s]Loading weights:  48%|████▊     | 207/427 [00:33<00:24,  8.82it/s]Loading weights:  49%|████▉     | 209/427 [00:33<00:26,  8.22it/s]Loading weights:  50%|████▉     | 212/427 [00:34<00:22,  9.75it/s]Loading weights:  51%|█████     | 218/427 [00:34<00:15, 13.20it/s]Loading weights:  52%|█████▏    | 222/427 [00:34<00:15, 13.43it/s]Loading weights:  52%|█████▏    | 224/427 [00:34<00:16, 12.39it/s]Loading weights:  53%|█████▎    | 226/427 [00:35<00:26,  7.50it/s]Loading weights:  53%|█████▎    | 228/427 [00:35<00:27,  7.31it/s]Loading weights:  55%|█████▌    | 235/427 [00:36<00:15, 12.60it/s]Loading weights:  56%|█████▌    | 237/427 [00:36<00:15, 12.61it/s]Loading weights:  56%|█████▌    | 239/427 [00:37<00:29,  6.44it/s]Loading weights:  56%|█████▋    | 241/427 [00:38<00:45,  4.11it/s]Loading weights:  58%|█████▊    | 249/427 [00:38<00:23,  7.44it/s]Loading weights:  59%|█████▉    | 251/427 [00:38<00:25,  6.80it/s]Loading weights:  59%|█████▉    | 254/427 [00:39<00:23,  7.52it/s]Loading weights:  60%|█████▉    | 256/427 [00:39<00:29,  5.85it/s]Loading weights:  60%|██████    | 258/427 [00:40<00:27,  6.07it/s]Loading weights:  61%|██████    | 259/427 [00:40<00:32,  5.12it/s]Loading weights:  61%|██████    | 260/427 [00:40<00:35,  4.67it/s]Loading weights:  62%|██████▏   | 264/427 [00:41<00:22,  7.11it/s]Loading weights:  62%|██████▏   | 266/427 [00:41<00:20,  7.91it/s]Loading weights:  64%|██████▍   | 274/427 [00:41<00:10, 14.34it/s]Loading weights:  65%|██████▍   | 276/427 [00:41<00:13, 11.22it/s]Loading weights:  65%|██████▌   | 278/427 [00:42<00:15,  9.41it/s]Loading weights:  66%|██████▌   | 280/427 [00:42<00:22,  6.59it/s]Loading weights:  67%|██████▋   | 285/427 [00:43<00:15,  9.25it/s]Loading weights:  68%|██████▊   | 289/427 [00:43<00:12, 10.91it/s]Loading weights:  68%|██████▊   | 291/427 [00:44<00:18,  7.48it/s]Loading weights:  69%|██████▊   | 293/427 [00:44<00:23,  5.76it/s]Loading weights:  69%|██████▉   | 294/427 [00:44<00:24,  5.33it/s]Loading weights:  71%|███████   | 302/427 [00:45<00:11, 11.28it/s]Loading weights:  71%|███████   | 304/427 [00:45<00:14,  8.46it/s]Loading weights:  72%|███████▏  | 306/427 [00:46<00:16,  7.56it/s]Loading weights:  72%|███████▏  | 308/427 [00:46<00:23,  5.05it/s]Loading weights:  73%|███████▎  | 311/427 [00:47<00:20,  5.78it/s]Loading weights:  73%|███████▎  | 312/427 [00:48<00:31,  3.65it/s]Loading weights:  74%|███████▍  | 317/427 [00:48<00:19,  5.74it/s]Loading weights:  75%|███████▍  | 319/427 [00:48<00:17,  6.30it/s]Loading weights:  77%|███████▋  | 327/427 [00:49<00:14,  6.96it/s]Loading weights:  77%|███████▋  | 329/427 [00:50<00:14,  6.68it/s]Loading weights:  78%|███████▊  | 331/427 [00:50<00:14,  6.43it/s]Loading weights:  78%|███████▊  | 332/427 [00:50<00:16,  5.90it/s]Loading weights:  78%|███████▊  | 333/427 [00:51<00:17,  5.33it/s]Loading weights:  79%|███████▉  | 339/427 [00:51<00:10,  8.19it/s]Loading weights:  80%|████████  | 343/427 [00:51<00:07, 11.08it/s]Loading weights:  81%|████████  | 345/427 [00:51<00:07, 11.60it/s]Loading weights:  81%|████████▏ | 347/427 [00:52<00:09,  8.23it/s]Loading weights:  83%|████████▎ | 355/427 [00:52<00:05, 13.35it/s]Loading weights:  84%|████████▎ | 357/427 [00:52<00:06, 11.25it/s]Loading weights:  84%|████████▍ | 360/427 [00:53<00:06, 10.05it/s]Loading weights:  85%|████████▌ | 365/427 [00:53<00:04, 12.95it/s]Loading weights:  86%|████████▌ | 367/427 [00:53<00:05, 10.31it/s]Loading weights:  87%|████████▋ | 370/427 [00:53<00:04, 11.75it/s]Loading weights:  87%|████████▋ | 373/427 [00:54<00:03, 13.54it/s]Loading weights:  89%|████████▉ | 380/427 [00:54<00:03, 12.67it/s]Loading weights:  89%|████████▉ | 382/427 [00:55<00:04,  9.52it/s]Loading weights:  90%|████████▉ | 384/427 [00:56<00:07,  6.07it/s]Loading weights:  90%|█████████ | 386/427 [00:56<00:06,  6.03it/s]Loading weights:  92%|█████████▏| 394/427 [00:56<00:03,  8.68it/s]Loading weights:  93%|█████████▎| 395/427 [00:57<00:04,  7.60it/s]Loading weights:  93%|█████████▎| 398/427 [00:57<00:03,  7.74it/s]Loading weights:  93%|█████████▎| 399/427 [00:57<00:03,  7.51it/s]Loading weights:  94%|█████████▎| 400/427 [00:57<00:03,  7.58it/s]Loading weights:  95%|█████████▌| 407/427 [00:58<00:01, 12.34it/s]Loading weights:  96%|█████████▋| 412/427 [00:58<00:01, 12.19it/s]Loading weights:  97%|█████████▋| 414/427 [00:58<00:01, 10.71it/s]Loading weights:  97%|█████████▋| 416/427 [00:59<00:01, 10.84it/s]Loading weights:  98%|█████████▊| 418/427 [00:59<00:00, 11.36it/s]Loading weights:  98%|█████████▊| 420/427 [00:59<00:00, 11.12it/s]Loading weights:  99%|█████████▉| 423/427 [00:59<00:00, 13.86it/s]Loading weights: 100%|██████████| 427/427 [00:59<00:00,  7.17it/s]
+triple_rows=880
+target_item_rows=595
+status=pass
+stage_elapsed_seconds[surprisal]=125.607653842
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:   0%|          | 2/427 [00:00<00:34, 12.31it/s]Loading weights:  10%|▉         | 41/427 [00:00<00:02, 181.85it/s]Loading weights:  16%|█▌        | 68/427 [00:00<00:01, 215.17it/s]Loading weights:  23%|██▎       | 100/427 [00:00<00:01, 249.63it/s]Loading weights:  32%|███▏      | 135/427 [00:00<00:01, 277.63it/s]Loading weights:  40%|███▉      | 170/427 [00:00<00:00, 296.17it/s]Loading weights:  47%|████▋     | 202/427 [00:00<00:00, 300.47it/s]Loading weights:  56%|█████▌    | 239/427 [00:00<00:00, 317.33it/s]Loading weights:  64%|██████▎   | 272/427 [00:00<00:00, 318.82it/s]Loading weights:  72%|███████▏  | 306/427 [00:01<00:00, 321.78it/s]Loading weights:  80%|███████▉  | 340/427 [00:01<00:00, 320.81it/s]Loading weights:  87%|████████▋ | 373/427 [00:01<00:00, 313.31it/s]Loading weights:  96%|█████████▋| 412/427 [00:01<00:00, 331.81it/s]Loading weights: 100%|██████████| 427/427 [00:01<00:00, 288.55it/s]
+controls_context_scored=1/12
+controls_context_scored=12/12
+controls_word_scored=1/12
+controls_word_scored=12/12
+formal_context_triples_scored=1/880
+formal_context_triples_scored=50/880
+formal_context_triples_scored=100/880
+formal_context_triples_scored=150/880
+formal_context_triples_scored=200/880
+formal_context_triples_scored=250/880
+formal_context_triples_scored=300/880
+formal_context_triples_scored=350/880
+formal_context_triples_scored=400/880
+formal_context_triples_scored=450/880
+formal_context_triples_scored=500/880
+formal_context_triples_scored=550/880
+formal_context_triples_scored=600/880
+formal_context_triples_scored=650/880
+formal_context_triples_scored=700/880
+formal_context_triples_scored=750/880
+formal_context_triples_scored=800/880
+formal_context_triples_scored=850/880
+formal_context_triples_scored=880/880
+formal_word_triples_scored=1/880
+formal_word_triples_scored=50/880
+formal_word_triples_scored=100/880
+formal_word_triples_scored=150/880
+formal_word_triples_scored=200/880
+formal_word_triples_scored=250/880
+formal_word_triples_scored=300/880
+formal_word_triples_scored=350/880
+formal_word_triples_scored=400/880
+formal_word_triples_scored=450/880
+formal_word_triples_scored=500/880
+formal_word_triples_scored=550/880
+formal_word_triples_scored=600/880
+formal_word_triples_scored=650/880
+formal_word_triples_scored=700/880
+formal_word_triples_scored=750/880
+formal_word_triples_scored=800/880
+formal_word_triples_scored=850/880
+formal_word_triples_scored=880/880
+status=pass
+controls_positive=12/12
+formal_rows=3520/880/595
+manifest=runs/formal/20260908T224807Z/direct/direct_judgement_manifest.json
+stage_elapsed_seconds[rq2_direct]=288.207968251
+status=pass
+N=595
+G=553
+degrees_of_freedom=552
+beta_total=0.0032492315145643989
+beta_total_cr1_standard_error=0.00061987869754135533
+beta_total_confidence_interval_95=[0.0020316218549488087, 0.004466841174179989]
+beta_total_two_sided_p=2.2686130173477185e-07
+gamma_C=0.0026110590060801344
+gamma_C_cr1_standard_error=0.00067590915075931837
+gamma_C_confidence_interval_95=[0.001283390360179926, 0.0039387276519803425]
+gamma_C_two_sided_p=0.00012527566239676517
+M0_r_squared=0.040170435248517156
+M1_r_squared=0.046204362852639291
+manifest=runs/formal/20260908T224807Z/rq2/rq2_manifest.json
+stage_elapsed_seconds[rq2_analysis]=2.300903117
+FORMAL_STATUS=pass
+FORMAL_RUN_DIR=/workspace/qwen3p5-9b-metaphor-predictive-alignment/runs/formal/20260908T224807Z

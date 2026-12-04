@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-09-08T23:46:47.331331+00:00",
+  "inputs": {
+    "distance_summary": {
+      "path": "/workspace/qwen3p5-9b-metaphor-predictive-alignment/runs/formal/20260908T224807Z/distances/qwen3p5_9b_formal_distance_summary.json"
+    },
+    "run_manifest": {
+      "path": "/workspace/qwen3p5-9b-metaphor-predictive-alignment/runs/formal/20260908T224807Z/continuations/run_manifest.json"
+    },
+    "sentence_distances": {
+      "path": "/workspace/qwen3p5-9b-metaphor-predictive-alignment/runs/formal/20260908T224807Z/distances/qwen3p5_9b_formal_sentence_distances.csv"
+    }
+  },
+  "outputs": {
+    "results": {
+      "path": "/workspace/qwen3p5-9b-metaphor-predictive-alignment/runs/formal/20260908T224807Z/primary/primary_analysis_results.json"
+    }
+  },
+  "run_id": "munch-qwen3p5-9b-20260908T224851Z-9fd86dafddf5",
+  "schema": "munch-qwen3.5-9b-primary-analysis-identity/v1",
+  "status": "complete",
+  "verified_distance_summary_schema": "munch-qwen3.5-9b-distance-pipeline-summary/v1"
+}

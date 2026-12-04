@@ -1,0 +1,73 @@
+{
+  "configuration": {
+    "aggregation_order": [
+      "triple_x_seed",
+      "mean_seeds_within_triple",
+      "mean_triples_within_sentence_id"
+    ],
+    "comparisons": [
+      "M-A",
+      "M-I"
+    ],
+    "distance": "cosine after shared dimension-wise IAS standardisation",
+    "encoding": "continuation token IDs only; prefix excluded",
+    "h_qwen_tokens": 5,
+    "representation": "hidden_states[-1] mean over 5 token positions",
+    "seeds": [
+      11,
+      23,
+      37
+    ],
+    "set_distance": "mean of all 32 x 32 cross-set distances"
+  },
+  "counts": {
+    "sentence_rows": 595,
+    "triple_rows": 880,
+    "triple_seed_rows": 2640
+  },
+  "input": {
+    "continuations_file": "continuations.jsonl",
+    "items_file": "analysis_items.csv",
+    "records": 7920
+  },
+  "outputs": {
+    "sentence": {
+      "file": "qwen3p5_9b_formal_sentence_distances.csv"
+    },
+    "triple": {
+      "file": "qwen3p5_9b_formal_triple_distances.csv"
+    },
+    "triple_seed": {
+      "file": "qwen3p5_9b_formal_triple_seed_distances.csv"
+    }
+  },
+  "reference": {
+    "count": 4731,
+    "file": "ias_naturalstories_qwen3_5_9b_h5_final_stats.json",
+    "shared_for_conditions": [
+      "M",
+      "A",
+      "I"
+    ]
+  },
+  "schema": "munch-qwen3.5-9b-distance-pipeline-summary/v1",
+  "status": "pass",
+  "traceability": {
+    "sentence_summary_provenance": [
+      "sentence_id",
+      "triple_ids",
+      "i0s",
+      "seeds"
+    ],
+    "triple_seed_keys": [
+      "triple_id",
+      "i0",
+      "seed"
+    ],
+    "triple_summary_provenance": [
+      "triple_id",
+      "i0",
+      "seeds"
+    ]
+  }
+}

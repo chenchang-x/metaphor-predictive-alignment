@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-09-08T23:53:43.680676+00:00",
+  "inputs": {
+    "direct_target": {
+      "file": "runs/formal/20260908T224807Z/direct/direct_judgement_target.csv",
+      "rows": 595
+    },
+    "sentence_distances": {
+      "file": "runs/formal/20260908T224807Z/distances/qwen3p5_9b_formal_sentence_distances.csv",
+      "rows": 595
+    }
+  },
+  "model": {
+    "identifier": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "outputs": {
+    "items": {
+      "file": "rq2_items.csv",
+      "rows": 595
+    },
+    "results": {
+      "file": "rq2_results.json",
+      "rows": 1
+    }
+  },
+  "run_id": "munch-qwen3p5-9b-rq2-20260908T235343Z",
+  "runtime": {
+    "attention_implementation": "eager",
+    "cuda_driver": "570.211.01",
+    "cuda_runtime": "12.8",
+    "dtype": "bfloat16",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "model_id": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "python": "3.12.3",
+    "pytorch": "2.8.0+cu128",
+    "transformers": "5.16.1"
+  },
+  "schema": "munch-qwen3.5-9b-matched-rq2-manifest/v2",
+  "status": "complete"
+}

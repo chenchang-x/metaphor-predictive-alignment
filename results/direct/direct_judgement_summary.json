@@ -1,0 +1,31 @@
+{
+  "control_gate": {
+    "all_scores_finite": true,
+    "control_count": 12,
+    "minimum_positive_fraction": 0.6,
+    "order_row_count": 48,
+    "passed": true,
+    "positive_count": 12,
+    "positive_fraction": 1.0,
+    "positive_gate_context": "context",
+    "response_score_count": 96,
+    "result_row_count": 24,
+    "word_only_has_no_correctness_gate": true
+  },
+  "estimand": {
+    "target": "P_context,i and P_word,i are equal triple means within sentence_id; C_i = P_context,i - P_word,i",
+    "triple": "P_context,t and P_word,t are separately order-balanced; C_t = P_context,t - P_word,t"
+  },
+  "formal_counts": {
+    "judgement_contexts": 2,
+    "order_rows": 3520,
+    "response_score_count": 7040,
+    "source_sid_clusters": 553,
+    "target_rows": 595,
+    "triple_rows": 880
+  },
+  "run_id": "munch-qwen3p5-9b-direct-20260908T234925Z",
+  "schema": "munch-qwen3.5-9b-matched-direct-summary/v2",
+  "scope": "formal",
+  "status": "pass"
+}

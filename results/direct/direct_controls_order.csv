@@ -1,0 +1,433 @@
+schema,run_id,control_id,judgement_context,candidate_order,m_word,option_a,option_b,apt_response,inapt_response,task_input,user_message,prompt_token_count,response_a_token_ids,response_b_token_ids,log_probability_a_nats,log_probability_b_nats,apt_minus_inapt_nats
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-01,context,AI,exploded,became extremely angry,burst into physical pieces,A,B,"After hearing the cruel accusation, Daniel [TARGET: exploded] in furious protest","Input:
+After hearing the cruel accusation, Daniel [TARGET: exploded] in furious protest
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: became extremely angry
+Option B: burst into physical pieces
+
+Answer with exactly ""A"" or ""B"".",71,[32],[33],-0.007103189826011658,-5.507102966308594,5.499999776482582
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-01,context,IA,exploded,burst into physical pieces,became extremely angry,B,A,"After hearing the cruel accusation, Daniel [TARGET: exploded] in furious protest","Input:
+After hearing the cruel accusation, Daniel [TARGET: exploded] in furious protest
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: burst into physical pieces
+Option B: became extremely angry
+
+Answer with exactly ""A"" or ""B"".",71,[32],[33],-7.12653112411499,-0.0015310243470594287,7.125000099767931
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-02,context,AI,drowning,overwhelmed with too much work,submerged under water,A,B,"With sixty unanswered emails and five reports due, Maya was [TARGET: drowning] under urgent deadlines","Input:
+With sixty unanswered emails and five reports due, Maya was [TARGET: drowning] under urgent deadlines
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: overwhelmed with too much work
+Option B: submerged under water
+
+Answer with exactly ""A"" or ""B"".",76,[32],[33],-0.003919302020221949,-6.6289191246032715,6.6249998225830495
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-02,context,IA,drowning,submerged under water,overwhelmed with too much work,B,A,"With sixty unanswered emails and five reports due, Maya was [TARGET: drowning] under urgent deadlines","Input:
+With sixty unanswered emails and five reports due, Maya was [TARGET: drowning] under urgent deadlines
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: submerged under water
+Option B: overwhelmed with too much work
+
+Answer with exactly ""A"" or ""B"".",76,[32],[33],-8.000887870788574,-0.0008875959902070463,8.000000274798367
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-03,context,AI,cracked,solved the mystery,physically broke the case,A,B,"After comparing every fingerprint, the detective finally [TARGET: cracked] the difficult case","Input:
+After comparing every fingerprint, the detective finally [TARGET: cracked] the difficult case
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: solved the mystery
+Option B: physically broke the case
+
+Answer with exactly ""A"" or ""B"".",72,[32],[33],-0.0031264969147741795,-6.628126621246338,6.625000124331564
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-03,context,IA,cracked,physically broke the case,solved the mystery,B,A,"After comparing every fingerprint, the detective finally [TARGET: cracked] the difficult case","Input:
+After comparing every fingerprint, the detective finally [TARGET: cracked] the difficult case
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: physically broke the case
+Option B: solved the mystery
+
+Answer with exactly ""A"" or ""B"".",72,[32],[33],-8.750657081604004,-0.0006571040721610188,8.749999977531843
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-04,context,AI,stole,attracted the most attention,took property without permission,A,B,"Although she had only one short scene, the young actor [TARGET: stole] the entire show","Input:
+Although she had only one short scene, the young actor [TARGET: stole] the entire show
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: attracted the most attention
+Option B: took property without permission
+
+Answer with exactly ""A"" or ""B"".",76,[32],[33],-0.008740382269024849,-5.133740425109863,5.125000042840838
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-04,context,IA,stole,took property without permission,attracted the most attention,B,A,"Although she had only one short scene, the young actor [TARGET: stole] the entire show","Input:
+Although she had only one short scene, the young actor [TARGET: stole] the entire show
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: took property without permission
+Option B: attracted the most attention
+
+Answer with exactly ""A"" or ""B"".",76,[32],[33],-7.876397132873535,-0.0013972291490063071,7.874999903724529
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-05,context,AI,flew,passed surprisingly quickly,moved through the air,A,B,We enjoyed the holiday so much that the week [TARGET: flew] by very quickly,"Input:
+We enjoyed the holiday so much that the week [TARGET: flew] by very quickly
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: passed surprisingly quickly
+Option B: moved through the air
+
+Answer with exactly ""A"" or ""B"".",73,[32],[33],-0.008702685125172138,-5.133702754974365,5.125000069849193
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-05,context,IA,flew,moved through the air,passed surprisingly quickly,B,A,We enjoyed the holiday so much that the week [TARGET: flew] by very quickly,"Input:
+We enjoyed the holiday so much that the week [TARGET: flew] by very quickly
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: moved through the air
+Option B: passed surprisingly quickly
+
+Answer with exactly ""A"" or ""B"".",73,[32],[33],-4.884223461151123,-0.009223470464348793,4.874999990686774
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-06,context,AI,blossomed,developed successfully,produced flowers,A,B,"With mentoring and careful planning, her rough idea [TARGET: blossomed] into a business","Input:
+With mentoring and careful planning, her rough idea [TARGET: blossomed] into a business
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: developed successfully
+Option B: produced flowers
+
+Answer with exactly ""A"" or ""B"".",71,[32],[33],-0.00279845274053514,-6.752798557281494,6.750000104540959
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-06,context,IA,blossomed,produced flowers,developed successfully,B,A,"With mentoring and careful planning, her rough idea [TARGET: blossomed] into a business","Input:
+With mentoring and careful planning, her rough idea [TARGET: blossomed] into a business
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: produced flowers
+Option B: developed successfully
+
+Answer with exactly ""A"" or ""B"".",71,[32],[33],-8.125753402709961,-0.0007535954937338829,8.124999807216227
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-07,context,AI,cut,caused severe emotional pain,sliced her with a blade,A,B,"He spoke calmly, but his harsh criticism [TARGET: cut] her very deeply","Input:
+He spoke calmly, but his harsh criticism [TARGET: cut] her very deeply
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: caused severe emotional pain
+Option B: sliced her with a blade
+
+Answer with exactly ""A"" or ""B"".",74,[32],[33],-0.01673528179526329,-4.391735076904297,4.374999795109034
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-07,context,IA,cut,sliced her with a blade,caused severe emotional pain,B,A,"He spoke calmly, but his harsh criticism [TARGET: cut] her very deeply","Input:
+He spoke calmly, but his harsh criticism [TARGET: cut] her very deeply
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: sliced her with a blade
+Option B: caused severe emotional pain
+
+Answer with exactly ""A"" or ""B"".",74,[32],[33],-6.378054141998291,-0.0030543601606041193,6.374999781837687
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-08,context,AI,sleeps,becomes quiet or inactive,rests in unconscious sleep,A,B,"Restaurants, trains, and clubs remain busy all night because this city never [TARGET: sleeps] even after midnight","Input:
+Restaurants, trains, and clubs remain busy all night because this city never [TARGET: sleeps] even after midnight
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: becomes quiet or inactive
+Option B: rests in unconscious sleep
+
+Answer with exactly ""A"" or ""B"".",80,[32],[33],-1.506111741065979,-0.256111741065979,-1.25
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-08,context,IA,sleeps,rests in unconscious sleep,becomes quiet or inactive,B,A,"Restaurants, trains, and clubs remain busy all night because this city never [TARGET: sleeps] even after midnight","Input:
+Restaurants, trains, and clubs remain busy all night because this city never [TARGET: sleeps] even after midnight
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: rests in unconscious sleep
+Option B: becomes quiet or inactive
+
+Answer with exactly ""A"" or ""B"".",80,[32],[33],-2.0213124752044678,-0.14631237089633942,1.8750001043081284
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-09,context,AI,hit,encountered an obstacle,struck a physical surface,A,B,"Neither side would compromise, so the negotiations [TARGET: hit] a solid wall","Input:
+Neither side would compromise, so the negotiations [TARGET: hit] a solid wall
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: encountered an obstacle
+Option B: struck a physical surface
+
+Answer with exactly ""A"" or ""B"".",72,[32],[33],-0.005296484101563692,-5.75529670715332,5.750000223051757
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-09,context,IA,hit,struck a physical surface,encountered an obstacle,B,A,"Neither side would compromise, so the negotiations [TARGET: hit] a solid wall","Input:
+Neither side would compromise, so the negotiations [TARGET: hit] a solid wall
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: struck a physical surface
+Option B: encountered an obstacle
+
+Answer with exactly ""A"" or ""B"".",72,[32],[33],-5.629373073577881,-0.0043732719495892525,5.624999801628292
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-10,context,AI,flickered,remained faint and uncertain,flashed as visible light,A,B,"Despite repeated failures, a small amount of hope still [TARGET: flickered] through those months","Input:
+Despite repeated failures, a small amount of hope still [TARGET: flickered] through those months
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: remained faint and uncertain
+Option B: flashed as visible light
+
+Answer with exactly ""A"" or ""B"".",76,[32],[33],-0.03908403590321541,-3.414083957672119,3.3749999217689037
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-10,context,IA,flickered,flashed as visible light,remained faint and uncertain,B,A,"Despite repeated failures, a small amount of hope still [TARGET: flickered] through those months","Input:
+Despite repeated failures, a small amount of hope still [TARGET: flickered] through those months
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: flashed as visible light
+Option B: remained faint and uncertain
+
+Answer with exactly ""A"" or ""B"".",76,[32],[33],-5.008237361907959,-0.008237316273152828,5.000000045634806
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-11,context,AI,ignited,triggered an intense discussion,set the debate on fire,A,B,The unexpected policy announcement immediately [TARGET: ignited] debate across campus,"Input:
+The unexpected policy announcement immediately [TARGET: ignited] debate across campus
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: triggered an intense discussion
+Option B: set the debate on fire
+
+Answer with exactly ""A"" or ""B"".",71,[32],[33],-0.0649121105670929,-2.8149120807647705,2.7499999701976776
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-11,context,IA,ignited,set the debate on fire,triggered an intense discussion,B,A,The unexpected policy announcement immediately [TARGET: ignited] debate across campus,"Input:
+The unexpected policy announcement immediately [TARGET: ignited] debate across campus
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: set the debate on fire
+Option B: triggered an intense discussion
+
+Answer with exactly ""A"" or ""B"".",71,[32],[33],-4.759711265563965,-0.00971116591244936,4.7500000996515155
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-12,context,AI,froze,became completely still,turned into ice,A,B,Everyone stopped moving when the judge entered; the room [TARGET: froze] in sudden silence,"Input:
+Everyone stopped moving when the judge entered; the room [TARGET: froze] in sudden silence
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: became completely still
+Option B: turned into ice
+
+Answer with exactly ""A"" or ""B"".",73,[32],[33],-0.011592290364205837,-4.886592388153076,4.87500009778887
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-12,context,IA,froze,turned into ice,became completely still,B,A,Everyone stopped moving when the judge entered; the room [TARGET: froze] in sudden silence,"Input:
+Everyone stopped moving when the judge entered; the room [TARGET: froze] in sudden silence
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: turned into ice
+Option B: became completely still
+
+Answer with exactly ""A"" or ""B"".",73,[32],[33],-6.253058433532715,-0.0030585199128836393,6.249999913619831
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-01,word,AI,exploded,became extremely angry,burst into physical pieces,A,B,[TARGET: exploded],"Input:
+[TARGET: exploded]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: became extremely angry
+Option B: burst into physical pieces
+
+Answer with exactly ""A"" or ""B"".",61,[32],[33],-6.876487731933594,-0.001487578614614904,-6.875000153318979
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-01,word,IA,exploded,burst into physical pieces,became extremely angry,B,A,[TARGET: exploded],"Input:
+[TARGET: exploded]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: burst into physical pieces
+Option B: became extremely angry
+
+Answer with exactly ""A"" or ""B"".",61,[32],[33],-0.02774236723780632,-3.652742385864258,-3.6250000186264515
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-02,word,AI,drowning,overwhelmed with too much work,submerged under water,A,B,[TARGET: drowning],"Input:
+[TARGET: drowning]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: overwhelmed with too much work
+Option B: submerged under water
+
+Answer with exactly ""A"" or ""B"".",62,[32],[33],-6.75190544128418,-0.0019054129952564836,-6.750000028288923
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-02,word,IA,drowning,submerged under water,overwhelmed with too much work,B,A,[TARGET: drowning],"Input:
+[TARGET: drowning]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: submerged under water
+Option B: overwhelmed with too much work
+
+Answer with exactly ""A"" or ""B"".",62,[32],[33],-0.0502927303314209,-3.050292730331421,-3.0
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-03,word,AI,cracked,solved the mystery,physically broke the case,A,B,[TARGET: cracked],"Input:
+[TARGET: cracked]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: solved the mystery
+Option B: physically broke the case
+
+Answer with exactly ""A"" or ""B"".",61,[32],[33],-0.5264300107955933,-0.9014300107955933,0.375
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-03,word,IA,cracked,physically broke the case,solved the mystery,B,A,[TARGET: cracked],"Input:
+[TARGET: cracked]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: physically broke the case
+Option B: solved the mystery
+
+Answer with exactly ""A"" or ""B"".",61,[32],[33],-0.760572075843811,-0.635572075843811,0.125
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-04,word,AI,stole,attracted the most attention,took property without permission,A,B,[TARGET: stole],"Input:
+[TARGET: stole]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: attracted the most attention
+Option B: took property without permission
+
+Answer with exactly ""A"" or ""B"".",62,[32],[33],-8.62541675567627,-0.0004166688595432788,-8.625000086816726
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-04,word,IA,stole,took property without permission,attracted the most attention,B,A,[TARGET: stole],"Input:
+[TARGET: stole]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: took property without permission
+Option B: attracted the most attention
+
+Answer with exactly ""A"" or ""B"".",62,[32],[33],-0.0024876620154827833,-6.377487659454346,-6.374999997438863
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-05,word,AI,flew,passed surprisingly quickly,moved through the air,A,B,[TARGET: flew],"Input:
+[TARGET: flew]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: passed surprisingly quickly
+Option B: moved through the air
+
+Answer with exactly ""A"" or ""B"".",61,[32],[33],-6.501865386962891,-0.001865553087554872,-6.499999833875336
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-05,word,IA,flew,moved through the air,passed surprisingly quickly,B,A,[TARGET: flew],"Input:
+[TARGET: flew]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: moved through the air
+Option B: passed surprisingly quickly
+
+Answer with exactly ""A"" or ""B"".",61,[32],[33],-0.021514717489480972,-3.896514654159546,-3.874999936670065
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-06,word,AI,blossomed,developed successfully,produced flowers,A,B,[TARGET: blossomed],"Input:
+[TARGET: blossomed]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: developed successfully
+Option B: produced flowers
+
+Answer with exactly ""A"" or ""B"".",59,[32],[33],-1.8063387870788574,-0.18133872747421265,-1.6250000596046448
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-06,word,IA,blossomed,produced flowers,developed successfully,B,A,[TARGET: blossomed],"Input:
+[TARGET: blossomed]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: produced flowers
+Option B: developed successfully
+
+Answer with exactly ""A"" or ""B"".",59,[32],[33],-0.6951882243156433,-0.6951882243156433,0.0
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-07,word,AI,cut,caused severe emotional pain,sliced her with a blade,A,B,[TARGET: cut],"Input:
+[TARGET: cut]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: caused severe emotional pain
+Option B: sliced her with a blade
+
+Answer with exactly ""A"" or ""B"".",63,[32],[33],-5.5047736167907715,-0.004773530177772045,-5.500000086612999
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-07,word,IA,cut,sliced her with a blade,caused severe emotional pain,B,A,[TARGET: cut],"Input:
+[TARGET: cut]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: sliced her with a blade
+Option B: caused severe emotional pain
+
+Answer with exactly ""A"" or ""B"".",63,[32],[33],-0.03100525215268135,-3.5310051441192627,-3.4999998919665813
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-08,word,AI,sleeps,becomes quiet or inactive,rests in unconscious sleep,A,B,[TARGET: sleeps],"Input:
+[TARGET: sleeps]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: becomes quiet or inactive
+Option B: rests in unconscious sleep
+
+Answer with exactly ""A"" or ""B"".",62,[32],[33],-3.7744922637939453,-0.024492181837558746,-3.7500000819563866
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-08,word,IA,sleeps,rests in unconscious sleep,becomes quiet or inactive,B,A,[TARGET: sleeps],"Input:
+[TARGET: sleeps]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: rests in unconscious sleep
+Option B: becomes quiet or inactive
+
+Answer with exactly ""A"" or ""B"".",62,[32],[33],-0.03505804017186165,-3.41005802154541,-3.3749999813735485
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-09,word,AI,hit,encountered an obstacle,struck a physical surface,A,B,[TARGET: hit],"Input:
+[TARGET: hit]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: encountered an obstacle
+Option B: struck a physical surface
+
+Answer with exactly ""A"" or ""B"".",61,[32],[33],-4.388221740722656,-0.01322180312126875,-4.3749999376013875
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-09,word,IA,hit,struck a physical surface,encountered an obstacle,B,A,[TARGET: hit],"Input:
+[TARGET: hit]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: struck a physical surface
+Option B: encountered an obstacle
+
+Answer with exactly ""A"" or ""B"".",61,[32],[33],-0.027475766837596893,-3.6524758338928223,-3.6250000670552254
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-10,word,AI,flickered,remained faint and uncertain,flashed as visible light,A,B,[TARGET: flickered],"Input:
+[TARGET: flickered]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: remained faint and uncertain
+Option B: flashed as visible light
+
+Answer with exactly ""A"" or ""B"".",63,[32],[33],-1.8068435192108154,-0.18184354901313782,-1.6249999701976776
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-10,word,IA,flickered,flashed as visible light,remained faint and uncertain,B,A,[TARGET: flickered],"Input:
+[TARGET: flickered]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: flashed as visible light
+Option B: remained faint and uncertain
+
+Answer with exactly ""A"" or ""B"".",63,[32],[33],-0.022930694743990898,-3.89793062210083,-3.874999927356839
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-11,word,AI,ignited,triggered an intense discussion,set the debate on fire,A,B,[TARGET: ignited],"Input:
+[TARGET: ignited]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: triggered an intense discussion
+Option B: set the debate on fire
+
+Answer with exactly ""A"" or ""B"".",63,[32],[33],-2.931206464767456,-0.05620654672384262,-2.8749999180436134
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-11,word,IA,ignited,set the debate on fire,triggered an intense discussion,B,A,[TARGET: ignited],"Input:
+[TARGET: ignited]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: set the debate on fire
+Option B: triggered an intense discussion
+
+Answer with exactly ""A"" or ""B"".",63,[32],[33],-2.2394580841064453,-0.11445809155702591,2.1249999925494194
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-12,word,AI,froze,became completely still,turned into ice,A,B,[TARGET: froze],"Input:
+[TARGET: froze]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: became completely still
+Option B: turned into ice
+
+Answer with exactly ""A"" or ""B"".",60,[32],[33],-0.044392310082912445,-3.1693923473358154,3.125000037252903
+munch-qwen3.5-9b-matched-direct-control-order/v2,munch-qwen3p5-9b-direct-20260908T234925Z,control-12,word,IA,froze,turned into ice,became completely still,B,A,[TARGET: froze],"Input:
+[TARGET: froze]
+
+Which option better matches the meaning of the marked target in the input?
+
+Option A: turned into ice
+Option B: became completely still
+
+Answer with exactly ""A"" or ""B"".",60,[32],[33],-3.2890236377716064,-0.03902361914515495,3.2500000186264515
